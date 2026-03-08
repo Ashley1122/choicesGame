@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Light Path - Enhanced</title>
+    <style>
+
+    </style>
+    <link rel="stylesheet" href="./styles/index.css">
+    <script src="./index.js" defer></script>
+</head>
+
+<body>
+    <canvas id="gameCanvas"></canvas>
+
+    <div id="menu">
+        <div id="genderSection" class="genderSection">
+            <h2>Choose Your Gender</h2>
+            <button id="maleButton">Male</button>
+            <button id="femaleButton">Female</button>
+        </div>
+        <button id="startGameButton" style="display:none;">Start Game</button>
+    </div>
+
+    <div id="message"></div>
+
+    <div id="stats">
+        <span>❤️ Health: <span id="healthStat">100</span></span>
+        <span>💰 Time: <span id="timeStat">100</span></span>
+        <span id="wifeStatus">👩 Wife: <span id="wifeStat">Happy</span></span>
+        <span>👨‍👩‍👧‍👦 Children: <span id="childrenStat">Happy</span></span>
+    </div>
+    <div id="restartPrompt">
+        <p id="finalMessage"></p>
+        <button id="restartButton">Restart Game</button>
+    </div>
+    
+</body>
+
+</html>
